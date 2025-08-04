@@ -1,0 +1,9 @@
+# Ambiente Virtual - Ignorar a pasta venv
+venv/
+
+# Cache do Python - Ignorar arquivos temporários de compilação
+__pycache__/
+*.pyc
+
+# Arquivos temporários de áudio gerados pelo assistente
+*.mp3
